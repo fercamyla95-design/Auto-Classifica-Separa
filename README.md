@@ -1,2 +1,2 @@
 # Auto-Classifica-Separa
-Projeto iniciante de automação com Python, onde pega arquivos de uma pasta e faz a classificação e separa por pasta, como o desejado.
+Projeto inicial de automação desenvolvido em Python, responsável por processar arquivos de um diretório específico, realizando a classificação automática conforme critérios predefinidos e organizando-os em pastas correspondentes de forma estruturada e eficiente.
