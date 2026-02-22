@@ -1,0 +1,23 @@
+from tkinter.filedialog import askdirectory
+from os import listdir
+import os
+
+caminho = askdirectory(title="Selecione uma pasta")
+
+lista_arquivos = listdir(caminho)
+print(lista_arquivos)
+
+locais = {
+    "planilhas":[".xlsx"],
+    "imagens":[".jpeg"],
+    "codigos":[".xl", ".deb"]
+}
+
+for arquivo in lista_arquivos:
+    nome, extesao = os.path.splitext(f"{caminho}/{arquivo}")
+    for pasta in locais:
+        if extesao in locais[pasta]:
+            if not os.path.exists(f"{caminho}/{pasta}"):
+                os.mkdir(f"{caminho}/{pasta}")
+            os.rename(f"{caminho}/{arquivo}",f"{caminho}/{pasta}/{arquivo}")
+
